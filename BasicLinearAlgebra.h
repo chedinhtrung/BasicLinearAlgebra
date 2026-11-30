@@ -5,10 +5,10 @@
 #include <string.h>
 
 #include "ElementStorage.h"
-
+#include <algorithm>
 namespace BLA
 {
-
+using std::max; 
 template <typename DerivedType, int rows, int cols, typename d_type>
 struct MatrixBase
 {
